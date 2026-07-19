@@ -1,0 +1,6 @@
+{
+  "name": "Donat Kampar",
+  "description": "Aplikasi katalog dan pemesanan Donat Kampar online terintegrasi langsung dengan WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
